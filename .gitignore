@@ -1,0 +1,28 @@
+
+# Archivos temporales y de caché
+*.log
+*.tmp
+*.cache
+*.swp
+*.swo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno
+.env
+.env.*
+
+# Archivos de XAMPP y otros entornos locales
+xampp/
+.idea/
+.vscode/
+
+# Archivos de sesión PHP
+sess_*
+
+# Backups y archivos personales
+*.bak
+*.old
+*.orig
